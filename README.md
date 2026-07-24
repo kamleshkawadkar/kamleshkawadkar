@@ -1,7 +1,7 @@
 ## Hi there 👋
 ```
   $ whoami
-  > applied ai engineer · backend & distributed systems
+  > applied ai engineer · backend & distributed systems · api architect
 
   $ current_focus
   > ai infrastructure · open source llm  · data coordination
